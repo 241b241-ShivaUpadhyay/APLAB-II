@@ -1,2 +1,2 @@
 # APLAB-II
-This repo contains.. lab exercises
+This repo contains...
